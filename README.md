@@ -22,7 +22,9 @@ Nothing is installed without your click. The page "About" in the window shows wh
 |---|---|
 | Prices of the loot on the ground | Press **F2** in the game when item labels are on the screen |
 | Prices of everything in the inventory or the stash | Open it and press **F2**. Every item with a list price shows it, a gold frame marks what is worth at least 1 chaos, and the list says what all of it is worth together. It also works in the windows of merchants, trades and rituals. In a trade the list says what the other player offers and what you offer. Their offer can change at any time, so its prices go after a few seconds: press the key again just before you accept |
-| Price of one item | Point at it and press **Ctrl+C**. For rare items **Ctrl+Alt+C** is better, then the search on the trade site is more exact |
+| Price of one item | Point at it and press **Ctrl+C**. The button on the card opens the trade site with similar items. For uniques **Ctrl+Alt+C** makes that search more exact |
+| What similar items cost: rare gear, jewels, waystones and everything else without a list price | Switch on "Show offers from the trade site" in Settings, but read the warning below first. Then press **Ctrl+C** on the item, also in a map. The card shows the cheapest offers and what was compared. Click a tick to leave something out or to add it, and LootPrice asks again |
+| The game's own price check | **Shift+Alt+click** an item. That is not a part of LootPrice. It works in town and in your hideout, but not in a map |
 | Prices in the window Runeshape Combinations | Open it and press **F2** or **Ctrl+C**. Every reward gets its price. The prices go away when you scroll, then press again |
 | Hear the price when something drops | Open the page "Spoken prices" in the window and press "Turn on". When it says "On", type `/itemfilter LootPrice` in the game's chat. (Before that, the game says "Failed to load Item Filter", because there is none yet.) Later, `/reloaditemfilter` gives the game the newest prices; it also reads them when it starts |
 | Back to your own loot filter | Choose it again in the game's options |
@@ -38,11 +40,19 @@ Nothing is installed without your click. The page "About" in the window shows wh
 - Prices come about once an hour from the record of the in-game Currency Exchange (currency, runes, gems and so on) and from poe.ninja (uniques and tablets). Once a day the program also looks for new item names in the public item list of the RePoE project.
 - A wrong or missing price: right-click the icon next to the clock and choose "Save the last picture for checking", and send that picture to whoever gave you LootPrice.
 
+## Offers from the trade site: at your own risk
+
+The switch "Show offers from the trade site" in Settings is off until you turn it on. Grinding Gear Games does not document this search, and its rules do not allow programs to use it (Terms of Use, 7i; see https://www.pathofexile.com/developer/docs#resources). Features against its rules "can result in account termination for you as well as your users" (https://www.pathofexile.com/developer/docs#policy), so also for players who only use the program.
+
+With the switch on, LootPrice asks only when you press Ctrl+C on an item that has no list price or only a rough one, or when you change a tick on its card. It sends one search at a time, keeps to the speed limits that the site names, and uses no login and no cookies. It sends only what the item is, but the site sees your internet address, as with every page you open. When the site refuses, LootPrice leaves it alone for half an hour. While the switch is off, it never asks the trade site.
+
+The price on the card is the middle of the three cheapest offers of items that are as good or better, sellers with an instant buyout only. These are asking prices: with only a few offers, the real price can be lower.
+
 ## What LootPrice does, and what it does not do
 
-Grinding Gear Games allows tools to read the screen or the clipboard **once per key press** (https://www.pathofexile.com/developer/docs#policy). So LootPrice looks at the game only when you press its key: one press, one picture. After your own Ctrl+C in the game it reads the clipboard once, or takes one picture when nothing was copied. It never presses keys, never clicks, does not read the game's memory and never calls the trade site: it only builds a link that you can click. It never changes your own loot filter. Grinding Gear Games does not approve any tool, so nobody can promise that a tool is safe to use.
+Grinding Gear Games allows tools to read the screen or the clipboard **once per key press** (https://www.pathofexile.com/developer/docs#policy). So LootPrice looks at the game only when you press its key: one press, one picture. After your own Ctrl+C in the game it reads the clipboard once, or takes one picture when nothing was copied. It never presses keys, never clicks and does not read the game's memory. It never changes your own loot filter. It asks the trade site only when you have switched that on; otherwise it only builds a link that you can click. Grinding Gear Games does not approve any tool, so nobody can promise that a tool is safe to use.
 
-Nothing about you is sent anywhere. LootPrice downloads prices, item names and its own updates, and that is all. A suggestion goes to GitHub only when you press "Create" there yourself, and everyone can read it.
+Nothing about you is sent anywhere. LootPrice downloads prices, item names and its own updates. With the switch for the trade site on, it also sends that site what the copied item is. A suggestion goes to GitHub only when you press "Create" there yourself, and everyone can read it.
 
 ## Removing it
 
